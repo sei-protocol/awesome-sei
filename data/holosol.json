@@ -1,0 +1,12 @@
+{
+  "name": "Holosol",
+  "description": "Zero-signup 14-chain SuperRPC gateway covering Sei EVM, Solana, and 12 additional EVM networks with auto-chunked eth_getLogs (up to 500k blocks), x402 v2 pay-per-call billing, Zero-SDK plain-URL sessions, and a hosted MCP server.",
+  "categories": [
+    "Infrastructure::Tools",
+    "Infrastructure::AI"
+  ],
+  "links": {
+    "project": "https://holosol.xyz",
+    "docs": "https://holosol.xyz/llms.txt"
+  }
+}
