@@ -1,0 +1,12 @@
+{
+  "name": "Holosol",
+  "description": "Pay-per-call Sei EVM JSON-RPC gateway (https://holosol.xyz/evm/sei) and hosted MCP server powered by x402 v2 and Zero-SDK session URLs with up to 500k-block eth_getLogs and no API keys.",
+  "categories": [
+    "Infrastructure::Tools"
+  ],
+  "links": {
+    "project": "https://holosol.xyz/",
+    "github": "https://github.com/staccDOTsol/holosol-iaas",
+    "docs": "https://holosol.xyz/llms.txt"
+  }
+}
