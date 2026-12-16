@@ -1,0 +1,9 @@
+{
+  "name": "Codex Scan",
+  "description": "Codex Scan is a block explorer for Sei EVM mainnet. Look up a transaction to see decoded contract calls, token transfers and swaps.",
+  "categories": ["Infrastructure::Analytics"],
+  "links": {
+    "project": "https://scan.codex.io/sei",
+    "docs": "https://docs.codex.io/extra/codex-scan"
+  }
+}
