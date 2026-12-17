@@ -1,0 +1,12 @@
+{
+  "name": "Bitpont",
+  "description": "Bitpont provides a REST API for token swap quotes on Sei EVM (chain ID 1329). Its Sei interface routes swaps through DragonSwap for users to review and sign with their wallets.",
+  "categories": [
+    "Infrastructure::Tools"
+  ],
+  "links": {
+    "project": "https://www.bitpont.com/swap/sei/",
+    "docs": "https://www.bitpont.com/developers/api-reference/",
+    "github": "https://github.com/bitpont/bitpont"
+  }
+}
