@@ -1,0 +1,11 @@
+{
+  "name": "Fluid",
+  "description": "Free, open-source, non-custodial multi-chain wallet with Sei EVM support, seed-phrase-only access, multi-chain swaps and Lightning.",
+  "categories": [
+    "Wallets::Browser"
+  ],
+  "links": {
+    "project": "https://fluidwallet.dpdns.org/",
+    "github": "https://github.com/Townsvilledh/fluid-wallet"
+  }
+}
